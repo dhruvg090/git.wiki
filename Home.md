@@ -15,9 +15,7 @@ Welcome to the git wiki!
 14:the file will be opened now click on edit button (pencil icon) To make the change in file. 
 15:the file will be opened in edit mode. 
 16:after making the changes click on commite changes button which is in the bottom, To save the change you have mode. 
-         
      Let us create pull request now. Pull request are proposed changes to a repesoritory submited by a user and accepted or rejected by a repository collaboration. 
-
        Let us created a pull request for branch 1 which is created recently. By created pull request for branch 1 you are accepted the change that have made in the file "hello. C".if the change are valid, pull request will be created successfully and then you can merge the change in your original file by created merge request. 
 17:click on the repository name (hello-worls) which is on the top of the pages. Click on compare  and pull request  for branch1.
 18:the pull request will be opened and you can see the changes you have made in the file. The change will be highlighted. 
